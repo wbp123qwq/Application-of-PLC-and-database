@@ -1,0 +1,12 @@
+release/main.o
+release/mysqlmanager.o
+release/plcbusinesslogic.o
+release/plcuicontrolcreator.o
+release/plcuilayoutmanager.o
+release/widget.o
+release/snap7.o
+release/moc_mysqlmanager.o
+release/moc_plcbusinesslogic.o
+release/moc_plcuicontrolcreator.o
+release/moc_plcuilayoutmanager.o
+release/moc_widget.o

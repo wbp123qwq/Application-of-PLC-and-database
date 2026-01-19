@@ -1,0 +1,12 @@
+debug/main.o
+debug/mysqlmanager.o
+debug/plcbusinesslogic.o
+debug/plcuicontrolcreator.o
+debug/plcuilayoutmanager.o
+debug/widget.o
+debug/snap7.o
+debug/moc_mysqlmanager.o
+debug/moc_plcbusinesslogic.o
+debug/moc_plcuicontrolcreator.o
+debug/moc_plcuilayoutmanager.o
+debug/moc_widget.o
